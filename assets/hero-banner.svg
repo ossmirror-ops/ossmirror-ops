@@ -1,0 +1,88 @@
+<svg width="900" height="240" viewBox="0 0 900 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070d1a"/>
+      <stop offset="55%" stop-color="#0d172a"/>
+      <stop offset="100%" stop-color="#091324"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(160 40) rotate(25) scale(360 180)">
+      <stop stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 200) rotate(180) scale(300 160)">
+      <stop stop-color="#34d399" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="48" y1="80" x2="540" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="65%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.45"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="238" rx="18" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="238" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="898" height="238" rx="18" fill="url(#glow1)"/>
+  <rect x="1" y="1" width="898" height="238" rx="18" fill="url(#glow2)"/>
+
+  <!-- Top Status Pill -->
+  <rect x="44" y="30" width="234" height="26" rx="13" fill="#0f172a" stroke="#34d399" stroke-opacity="0.4"/>
+  <circle cx="62" cy="43" r="4.5" fill="#34d399">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="75" y="47" fill="#a7f3d0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="600" letter-spacing="0.6">LAX-01 · OPERATIONAL</text>
+
+  <!-- Location Pill -->
+  <rect x="290" y="30" width="166" height="26" rx="13" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.32"/>
+  <text x="306" y="47" fill="#bae6fd" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="500">Los Angeles, US</text>
+
+  <!-- Main Heading -->
+  <text x="44" y="106" fill="url(#titleGrad)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="36" font-weight="800" letter-spacing="-0.6">David Martinez</text>
+  <text x="330" y="106" fill="#64748b" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" font-weight="600">@ossmirror-ops</text>
+
+  <!-- Subtitle -->
+  <text x="44" y="138" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="400">
+    Infrastructure Engineer · Systems Builder (Rust / Axum / Linux) · OSSMirror Operator
+  </text>
+
+  <!-- Bottom Telemetry Chips -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="600">
+    <rect x="44" y="168" width="154" height="34" rx="9" fill="#0f172a" fill-opacity="0.9" stroke="#334155"/>
+    <text x="60" y="189" fill="#38bdf8">62</text>
+    <text x="82" y="189" fill="#cbd5e1">Live Mirrors</text>
+
+    <rect x="210" y="168" width="166" height="34" rx="9" fill="#0f172a" fill-opacity="0.9" stroke="#334155"/>
+    <text x="226" y="189" fill="#34d399">IPv6</text>
+    <text x="262" y="189" fill="#cbd5e1">Dual-Stack</text>
+
+    <rect x="388" y="168" width="164" height="34" rx="9" fill="#0f172a" fill-opacity="0.9" stroke="#334155"/>
+    <text x="404" y="189" fill="#a78bfa">TLS 1.3</text>
+    <text x="462" y="189" fill="#cbd5e1">HTTP/2</text>
+
+    <rect x="564" y="168" width="164" height="34" rx="9" fill="#0f172a" fill-opacity="0.9" stroke="#334155"/>
+    <text x="580" y="189" fill="#fb923c">Rust</text>
+    <text x="616" y="189" fill="#cbd5e1">Axum / Tokio</text>
+  </g>
+
+  <!-- Right Decorative Node Emblem -->
+  <g transform="translate(788, 108)">
+    <circle r="54" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <circle r="38" stroke="#34d399" stroke-opacity="0.28" stroke-width="1.5"/>
+    <circle r="22" fill="#0ea5e9" fill-opacity="0.14" stroke="#38bdf8" stroke-width="1.5"/>
+    <circle r="6" fill="#38bdf8"/>
+    <circle cx="38" cy="0" r="3.5" fill="#34d399"/>
+    <circle cx="-27" cy="-27" r="3" fill="#a78bfa"/>
+    <circle cx="-20" cy="32" r="3" fill="#fb923c"/>
+    <line x1="6" y1="0" x2="34" y2="0" stroke="#34d399" stroke-opacity="0.5" stroke-width="1.2"/>
+    <line x1="-5" y1="-5" x2="-24" y2="-24" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="1.2"/>
+    <line x1="-4" y1="5" x2="-18" y2="29" stroke="#fb923c" stroke-opacity="0.5" stroke-width="1.2"/>
+  </g>
+</svg>

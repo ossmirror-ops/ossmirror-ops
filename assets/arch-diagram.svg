@@ -1,0 +1,51 @@
+<svg width="900" height="175" viewBox="0 0 900 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="900" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="173" rx="14" fill="url(#abg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <text x="24" y="30" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">OSSMIRROR · LAX-01 EDGE ARCHITECTURE</text>
+
+  <!-- Box 1: Clients -->
+  <rect x="24" y="48" width="175" height="98" rx="11" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="40" y="74" fill="#38bdf8" font-family="ui-monospace,monospace" font-size="12" font-weight="700">01 · EDGE INGRESS</text>
+  <text x="40" y="96" fill="#e2e8f0" font-family="-apple-system,sans-serif" font-size="12.5" font-weight="600">ossmirror.org</text>
+  <text x="40" y="116" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="11">Dual-Stack IPv4/IPv6</text>
+  <text x="40" y="132" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="11">TLS 1.3 · PROXY Proto</text>
+
+  <!-- Arrow 1 -->
+  <path d="M 205 97 L 238 97" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <polygon points="238,93 246,97 238,101" fill="#38bdf8"/>
+
+  <!-- Box 2: Nginx Cache -->
+  <rect x="252" y="48" width="196" height="98" rx="11" fill="#111c33" stroke="#34d399" stroke-opacity="0.45"/>
+  <text x="268" y="74" fill="#34d399" font-family="ui-monospace,monospace" font-size="12" font-weight="700">02 · NGINX CACHE POOL</text>
+  <text x="268" y="96" fill="#e2e8f0" font-family="-apple-system,sans-serif" font-size="12.5" font-weight="600">LRU Disk Cache &amp; Help</text>
+  <text x="268" y="116" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="11">62 Reverse-Proxy Pools</text>
+  <text x="268" y="132" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="11">Zero-FOUC EN/ZH Docs</text>
+
+  <!-- Arrow 2 -->
+  <path d="M 454 97 L 487 97" stroke="#34d399" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <polygon points="487,93 495,97 487,101" fill="#34d399"/>
+
+  <!-- Box 3: Upstreams -->
+  <rect x="501" y="48" width="186" height="98" rx="11" fill="#111c33" stroke="#a78bfa" stroke-opacity="0.45"/>
+  <text x="517" y="74" fill="#a78bfa" font-family="ui-monospace,monospace" font-size="12" font-weight="700">03 · 62 UPSTREAMS</text>
+  <text x="517" y="96" fill="#e2e8f0" font-family="-apple-system,sans-serif" font-size="12.5" font-weight="600">OS &amp; Dev Ecosystems</text>
+  <text x="517" y="116" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="11">Debian·Ubuntu·Arch·Alpine</text>
+  <text x="517" y="132" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="11">PyPI·crates.io·Go·Docker</text>
+
+  <!-- Arrow 3 -->
+  <path d="M 693 97 L 722 97" stroke="#fb923c" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <polygon points="722,93 730,97 722,101" fill="#fb923c"/>
+
+  <!-- Box 4: Rust Telemetry -->
+  <rect x="736" y="48" width="140" height="98" rx="11" fill="#111c33" stroke="#fb923c" stroke-opacity="0.45"/>
+  <text x="750" y="74" fill="#fb923c" font-family="ui-monospace,monospace" font-size="12" font-weight="700">04 · TELEMETRY</text>
+  <text x="750" y="96" fill="#e2e8f0" font-family="-apple-system,sans-serif" font-size="12.5" font-weight="600">Rust Ops Stack</text>
+  <text x="750" y="116" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="11">tunasync.json API</text>
+  <text x="750" y="132" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="11">SHA256SUMS · Probes</text>
+</svg>
